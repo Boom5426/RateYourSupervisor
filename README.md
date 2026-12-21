@@ -38,3 +38,10 @@
 
 在做决定之前，尽可能地收集信息，包括与当前和前任学生交流，参加导师的讲座或会议，以及直接与导师沟通等。明智的选择将有助于你的研究生学习和未来发展。
 
+
+
+---
+
+## MITNC-1.0 Scope
+
+Original material in this repository authored by Bo Li (GitHub: `Boom5426`) and owned by him is licensed under [MITNC-1.0](LICENSE-MITNC). This grant is limited to material for which Bo Li holds the relevant copyright and authority to license it. It does not relicense upstream or third-party code, papers, datasets, figures, images, community contributions, or coauthor-owned material. Existing license files, notices, and third-party terms remain applicable to their respective materials; previously granted licenses are not revoked. See the linked license file for the repository-specific scope.
